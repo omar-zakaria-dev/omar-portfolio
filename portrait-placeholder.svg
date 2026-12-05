@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Portrait placeholder">
+<rect width="400" height="500" fill="#1c2230"/>
+<circle cx="200" cy="190" r="72" fill="#2b3447"/>
+<path d="M60 500c0-92 62-150 140-150s140 58 140 150z" fill="#2b3447"/>
+<text x="200" y="215" text-anchor="middle" font-family="Georgia,serif" font-size="64" fill="#7d8ba6">OZ</text>
+</svg>
