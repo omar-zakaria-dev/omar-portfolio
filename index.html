@@ -132,7 +132,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 </div>
 </div>
 <figure class="photo">
-<img id="portrait" src="portrait.jpg" alt="Portrait of Omar Zakaria" width="400" height="500" fetchpriority="high" onerror="this.onerror=null;this.src='portrait-placeholder.svg'">
+<img id="portrait" src="portrait.jpg" alt="Portrait of Omar Zakaria" width="400" height="500" fetchpriority="high" onerror="var s=this.src;this.onerror=function(){this.onerror=null;this.src='portrait-placeholder.svg'};if(s.indexOf('portrait.jpg')>-1){this.src='portrait.svg'}else{this.onerror()}">
 </figure>
 </div></div>
 
