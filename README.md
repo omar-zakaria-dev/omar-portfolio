@@ -13,7 +13,7 @@ The page shows one file: `portrait.jpg` in the root of this repo.
 3. Click **Commit changes**. If a `portrait.jpg` already exists, the new one replaces it.
 4. Wait about a minute and refresh the site.
 
-Use a portrait-orientation photo (4:5 works best), under 1 MB. Until `portrait.jpg` exists, the page shows `portrait-placeholder.svg`.
+Use a portrait-orientation photo (4:5 works best), under 1 MB. If `portrait.jpg` is missing, the page falls back to `portrait.svg` (the current photo, taken from LinkedIn), then to `portrait-placeholder.svg`. Once you upload `portrait.jpg`, it takes priority and the other two are ignored.
 
 ## Edit the text
 
